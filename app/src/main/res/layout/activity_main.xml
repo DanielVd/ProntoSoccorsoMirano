@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/colorPrimary">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="10dp" android:paddingBottom="10dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_name" android:textSize="22sp" android:textColor="@color/white" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hospital_name" android:textSize="14sp" android:textColor="@color/white" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:background="@color/surfaceBackground">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:background="@drawable/card_background" android:orientation="vertical" android:padding="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/total" android:textSize="13sp" android:textColor="@color/secondaryText" android:gravity="center" />
+                        <TextView android:id="@+id/summary_total" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="24sp" android:textColor="@color/primaryText" android:textStyle="bold" android:gravity="center" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/care" android:textSize="13sp" android:textColor="@color/secondaryText" android:gravity="center" />
+                        <TextView android:id="@+id/summary_care" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="24sp" android:textColor="@color/primaryText" android:textStyle="bold" android:gravity="center" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/waiting" android:textSize="13sp" android:textColor="@color/secondaryText" android:gravity="center" />
+                        <TextView android:id="@+id/summary_waiting" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="24sp" android:textColor="@color/primaryText" android:textStyle="bold" android:gravity="center" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:id="@+id/data_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/loading" android:textSize="14sp" android:textColor="@color/secondaryText" android:accessibilityLiveRegion="polite" android:paddingBottom="8dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:background="@drawable/card_background" android:orientation="vertical" android:padding="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/red" android:textSize="16sp" android:textColor="@color/triageRed" android:textStyle="bold" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/red_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/triageRed" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/care" android:textSize="13sp" android:textColor="@color/secondaryText" />
+                        <TextView android:id="@+id/red_care" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="20sp" android:textColor="@color/primaryText" android:textStyle="bold" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/waiting" android:textSize="13sp" android:textColor="@color/secondaryText" />
+                        <TextView android:id="@+id/red_waiting" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="20sp" android:textColor="@color/primaryText" android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/red_bar" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="8dp" android:orientation="horizontal" android:background="@color/barTrack" android:importantForAccessibility="no">
+                    <View android:id="@+id/red_bar_care" android:layout_width="0dp" android:layout_height="match_parent" android:background="@color/triageRed" />
+                    <View android:id="@+id/red_bar_waiting" android:layout_width="0dp" android:layout_height="match_parent" android:background="@color/triageRed" android:alpha="0.35" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:background="@drawable/card_background" android:orientation="vertical" android:padding="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/orange" android:textSize="16sp" android:textColor="@color/triageOrange" android:textStyle="bold" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/orange_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/triageOrange" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/care" android:textSize="13sp" android:textColor="@color/secondaryText" />
+                        <TextView android:id="@+id/orange_care" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="20sp" android:textColor="@color/primaryText" android:textStyle="bold" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/waiting" android:textSize="13sp" android:textColor="@color/secondaryText" />
+                        <TextView android:id="@+id/orange_waiting" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="20sp" android:textColor="@color/primaryText" android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/orange_bar" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="8dp" android:orientation="horizontal" android:background="@color/barTrack" android:importantForAccessibility="no">
+                    <View android:id="@+id/orange_bar_care" android:layout_width="0dp" android:layout_height="match_parent" android:background="@color/triageOrange" />
+                    <View android:id="@+id/orange_bar_waiting" android:layout_width="0dp" android:layout_height="match_parent" android:background="@color/triageOrange" android:alpha="0.35" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:background="@drawable/card_background" android:orientation="vertical" android:padding="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/yellow" android:textSize="16sp" android:textColor="@color/triageYellow" android:textStyle="bold" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/yellow_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/triageYellow" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/care" android:textSize="13sp" android:textColor="@color/secondaryText" />
+                        <TextView android:id="@+id/yellow_care" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="20sp" android:textColor="@color/primaryText" android:textStyle="bold" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/waiting" android:textSize="13sp" android:textColor="@color/secondaryText" />
+                        <TextView android:id="@+id/yellow_waiting" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="20sp" android:textColor="@color/primaryText" android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/yellow_bar" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="8dp" android:orientation="horizontal" android:background="@color/barTrack" android:importantForAccessibility="no">
+                    <View android:id="@+id/yellow_bar_care" android:layout_width="0dp" android:layout_height="match_parent" android:background="@color/triageYellow" />
+                    <View android:id="@+id/yellow_bar_waiting" android:layout_width="0dp" android:layout_height="match_parent" android:background="@color/triageYellow" android:alpha="0.35" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:background="@drawable/card_background" android:orientation="vertical" android:padding="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/green" android:textSize="16sp" android:textColor="@color/triageGreen" android:textStyle="bold" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/green_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/triageGreen" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/care" android:textSize="13sp" android:textColor="@color/secondaryText" />
+                        <TextView android:id="@+id/green_care" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="20sp" android:textColor="@color/primaryText" android:textStyle="bold" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/waiting" android:textSize="13sp" android:textColor="@color/secondaryText" />
+                        <TextView android:id="@+id/green_waiting" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="20sp" android:textColor="@color/primaryText" android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/green_bar" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="8dp" android:orientation="horizontal" android:background="@color/barTrack" android:importantForAccessibility="no">
+                    <View android:id="@+id/green_bar_care" android:layout_width="0dp" android:layout_height="match_parent" android:background="@color/triageGreen" />
+                    <View android:id="@+id/green_bar_waiting" android:layout_width="0dp" android:layout_height="match_parent" android:background="@color/triageGreen" android:alpha="0.35" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:background="@drawable/card_background" android:orientation="vertical" android:padding="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/white_code" android:textSize="16sp" android:textColor="@color/triageWhite" android:textStyle="bold" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/white_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/triageWhite" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/care" android:textSize="13sp" android:textColor="@color/secondaryText" />
+                        <TextView android:id="@+id/white_care" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="20sp" android:textColor="@color/primaryText" android:textStyle="bold" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/waiting" android:textSize="13sp" android:textColor="@color/secondaryText" />
+                        <TextView android:id="@+id/white_waiting" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="20sp" android:textColor="@color/primaryText" android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/white_bar" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="8dp" android:orientation="horizontal" android:background="@color/barTrack" android:importantForAccessibility="no">
+                    <View android:id="@+id/white_bar_care" android:layout_width="0dp" android:layout_height="match_parent" android:background="@color/triageWhite" />
+                    <View android:id="@+id/white_bar_waiting" android:layout_width="0dp" android:layout_height="match_parent" android:background="@color/triageWhite" android:alpha="0.35" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="12dp" android:paddingEnd="4dp">
+        <TextView android:id="@+id/lastUpdated" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/white" android:textSize="13sp" />
+        <ImageButton android:id="@+id/refreshIcon" android:layout_width="48dp" android:layout_height="48dp" android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_refresh" android:contentDescription="@string/refresh" android:tint="@color/white" />
+        <ImageButton android:id="@+id/helpIcon" android:layout_width="48dp" android:layout_height="48dp" android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_info" android:contentDescription="@string/info" android:tint="@color/white" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,21 @@
+<resources>
+    <color name="colorPrimary">#005A8C</color>
+    <color name="colorPrimaryDark">#005A8C</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="colorAccent">#E0F7FA</color>
+    <color name="bottomBarColor">#005A8C</color>
+    <color name="action_bar_color">#005A8C</color>
+    <color name="surfaceBackground">#F5F7FA</color>
+    <color name="cardSurface">#FFFFFF</color>
+    <color name="primaryText">#192530</color>
+    <color name="secondaryText">#53616D</color>
+    <color name="cardBorder">#DCE4EA</color>
+    <color name="barTrack">#DCE4EA</color>
+    <color name="triageRed">#B22222</color>
+    <color name="triageYellow">#956600</color>
+    <color name="triageGreen">#207C39</color>
+    <color name="triageWhite">#626E79</color>
+    <color name="linkText">#005A8C</color>
+    <color name="triageOrange">#C05400</color>
+</resources>

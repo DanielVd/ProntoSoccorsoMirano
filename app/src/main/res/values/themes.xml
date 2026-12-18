@@ -1,0 +1,1 @@
+<resources><style name="Theme.ProntoSoccorsoMirano" parent="Theme.Material3.DayNight.NoActionBar"><item name="colorPrimary">@color/colorPrimary</item><item name="colorOnPrimary">@color/white</item></style></resources>

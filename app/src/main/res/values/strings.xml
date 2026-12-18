@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Pronto Soccorso Mirano</string>
+    <string name="hospital_name">Ospedale di Mirano</string>
+    <string name="app_description">Pronto Soccorso Mirano è un’app indipendente sviluppata da Daniel Vedovato. Mostra il numero di pazienti in cura e in attesa per codice di triage. I dati sono informativi e non indicano i tempi di attesa. In caso di emergenza chiama il 112.</string>
+    <string name="privacy_policy">Informativa sulla privacy</string>
+    <string name="privacy_policy_url">https://www.danielvedovato.it/privacy-policy-pronto-soccorso-mirano/</string>
+    <string name="refresh">Aggiorna</string>
+    <string name="info">Informazioni</string>
+    <string name="total">Totale</string>
+    <string name="care">In cura</string>
+    <string name="waiting">In attesa</string>
+    <string name="red">Codice rosso</string>
+    <string name="yellow">Codice giallo</string>
+    <string name="green">Codice verde</string>
+    <string name="white_code">Codice bianco</string>
+    <string name="loading">Caricamento dati…</string>
+    <string name="unavailable">Dati non disponibili</string>
+    <string name="stale">Dati non aggiornati</string>
+    <string name="updated">Aggiornato: %1$s</string>
+    <string name="available">Dati disponibili</string>
+    <string name="no_update">Nessun aggiornamento disponibile</string>
+    <string name="checking_previous">Verifica in corso — ultimo dato disponibile</string>
+    <string name="orange">Codice arancio</string>
+</resources>
